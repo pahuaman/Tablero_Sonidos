@@ -1,0 +1,25 @@
+Carpeta Controller
+- editar_audio.php
+- subir_audio.php
+Carpeta css
+- style.css
+Carpeta img
+-- aquí las imagenes para el frontend de la aplicación
+Carpeta js
+- jquery.js --> Framework que utilizo
+- main.js
+Carpeta model
+- Conectar.php
+- ManejoObjeto.php
+- ObjetoAudio.php
+- Paginacion.php
+Carpeta uploads
+-- aquí se suben los audios para la aplicación
+Carpeta view
+- Borrar.php
+- Contacto.php
+- Editar.php
+- Formulario.php
+- MostrarAudios.php
+
+index.php --> afuera de todas las carpetas
